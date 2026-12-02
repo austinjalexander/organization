@@ -60,6 +60,11 @@ three documents were moved and renamed, three folders were created, and all
 SHA-256 and provider content hashes match. The refreshed physics catalog
 includes the new periodical path. Results and reverse paths are in
 `.local/B02i-results.md`; 14 immediate desktop entries remain for review.
+B02j is complete: two Word documents were moved and renamed into existing
+folders, preserving their original bytes. Independent post-move SHA-256 and
+provider content hashes match; twelve other desktop entries and four existing
+destination entries are unchanged. Results, reading limitations and reverse
+paths are in `.local/B02j-results.md` and `.local/B02j-manifest.json`.
 The initial review is in ignored
 `.local/initial-review.json`; `.local/initial-review.html` is its searchable view.
 Raw inventories and private decisions stay in `.local/`, outside Git tracking.
@@ -82,6 +87,42 @@ catalog and physics filename index are updated. Approval, results and reverse
 mapping are in `.local/books-2026-11-09-mit-3091/BK05-results.md` and its manifest.
 The two exact custom editions requested in that intake remain unacquired; the
 filed book is a separately identified open-textbook adaptation.
+The November 21 approved one-file optics filing is complete: local SHA-256 and
+Dropbox provider content hashes match, the private catalog points to the canonical
+file, and the physics filename index is refreshed. All 20 existing destination
+entries are unchanged. Four requested editions remain unacquired. Private results
+and rollback mapping are in
+`.local/books-2026-11-19-optics/required-seven/filing-results.md`.
+
+The December 1 approved one-book filing is complete in the existing statistical
+physics subject folder. Local SHA-256 and Dropbox provider content hashes match,
+the private holding points to Dropbox, and the metadata-only physics filename
+index is refreshed. The existing destination entry is unchanged. Private approval,
+verification and rollback records are in
+`.local/books-2026-12-01-daily/filing-results.json` and its manifest.
+
+The December 1 approved existing-book filing is complete in the established
+optics folder. The cloud move and rename preserve the file identity; independently
+retrieved SHA-256 and Dropbox provider content hashes match the reviewed copy.
+All 21 pre-existing destination entries are unchanged. The private holding and
+metadata-only physics filename index are updated. Approval, verification and
+rollback mapping are in `.local/books-2026-12-01-grynberg/filing-results.json`
+and its manifest.
+
+The December 1 approved selected-download book filing is complete in the existing
+optics folder. Local SHA-256 matches, the original path is absent, and all 22
+pre-existing destination entries are unchanged. Dropbox name/path/size are
+confirmed; cloud bytes were not independently hashed. The private holding,
+physics canonical reading links and metadata-only filename index are updated.
+Approval, verification and reverse mapping are in
+`.local/books-2026-12-01-photon/filing-results.json` and its manifest.
+
+The December 1 approved selected-document duplicate disposition is complete.
+Finder moved the Downloads duplicate to Trash; the existing canonical Dropbox
+file and private working copy retain matching hashes. The exact trashed item
+was observed in Finder; its post-move hash is unavailable because macOS blocks
+command-line access to Trash. Approval, results, limitations and rollback mapping
+are in `.local/catechesis-2026-12-01/`.
 
 ## Metadata inventory
 
@@ -100,3 +141,7 @@ sizes are metadata observations, not verified cloud totals or disk usage.
 The initial approach adapts the physics repo's external-document/index split,
 placeholder handling, and reversible manifests. Its permission to reorganize
 selected books does not carry over here: this project requires batch sign-off.
+
+## Rubidium article filing completed — December 1, 2026
+
+The user approved revision 1 of the one-file article filing into the existing optics folder. The descriptive rename preserves the reviewed local SHA-256 and size; the original path is absent and all 23 pre-existing entries are unchanged. Dropbox name/path/size are confirmed; cloud bytes were not independently hashed. The private article record, experiment source locator and metadata-only physics filename index are updated. No new folders, overwrites, sharing changes or learner-progress events occurred. Exact approval, verification and reverse mapping are in `.local/papers-2026-12-01-rubidium/filing-results.json` and its manifest.

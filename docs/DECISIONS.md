@@ -1,5 +1,70 @@
 # Decisions
 
+## Selected-document duplicate disposition — December 1, 2026
+
+The user approved a one-file Downloads-to-Trash move after an identical document
+was found already filed in Dropbox. Finder completed the recoverable move;
+the exact item was observed in Trash and its Downloads path is absent. The
+canonical Dropbox file and private working copy retain their SHA-256 hashes,
+sizes, and modification times. macOS blocked command-line access to Trash,
+so the trashed copy was verified in Finder rather than rehashed. No permanent
+deletion, overwrite, Dropbox move, folder creation, or sharing change occurred.
+Private approval, manifests, limitations, results and rollback mapping are in
+`.local/catechesis-2026-12-01/`.
+
+## Selected-book filing approved and completed — December 1, 2026
+
+The user approved revision 1 with “approved”: one selected Downloads PDF moved
+and descriptively renamed into the existing optics folder. Local SHA-256 matches
+the reviewed source, the original path is absent, and all 22 pre-existing
+destination entries are unchanged. Dropbox confirms the new filename, path and
+size; cloud bytes were not independently hashed. The private digital holding and
+physics canonical reading links are updated. The metadata-only filename index
+contains 3,711 records with no errors and includes the new path. The reading stop
+remains unchanged. Approval, scan evidence, results and reverse mapping are in
+`.local/books-2026-12-01-photon/filing-results.json` and its manifest.
+
+## Existing-book optics filing approved and completed — December 1, 2026
+
+The user approved revision 1 with "approved": one exact existing Dropbox PDF
+move and rename into the established optics folder, catalog reference updates,
+and a metadata-only physics filename-index refresh. The file retains its provider
+ID, size and client modification time. Independently retrieved post-move SHA-256
+and provider content hashes match the reviewed copy; the original path is absent.
+All 21 pre-existing destination entries are unchanged. No new acquisition,
+folders, overwrites, merges, deletions or sharing changes occurred. The private
+holding now references the canonical destination; the refreshed index has 3,695
+records without errors and includes the local placeholder. Private approval,
+evidence, index snapshots, results and reverse mapping are in
+`.local/books-2026-12-01-grynberg/filing-results.json` and its manifest.
+
+## One-book filing approved and completed — December 1, 2026
+
+The user approved revision 1 of the concrete one-file proposal and its
+metadata-only physics filename-index refresh. The selected PDF moved with its
+filename preserved into the existing statistical physics subject folder. Local
+SHA-256 and Dropbox provider content hashes match the reviewed download; the
+staging source is absent. The one pre-existing immediate destination entry is
+unchanged. No folders, overwrites, merges, deletion or sharing changes occurred.
+The private holding now references Dropbox, and the refreshed index contains
+3,694 records with no scan errors and includes the new path. Private approval,
+manifests, scan evidence, verification, index snapshots and rollback mapping are
+in `.local/books-2026-12-01-daily/filing-results.json` and its manifest.
+
+## Seven-text optics filing approved and completed — November 21, 2026
+
+The user approved revision 1 of the one-file filing proposal with "approved".
+The selected PDF moved and was renamed into the existing optics folder. Local
+SHA-256 and Dropbox provider content hashes match the reviewed source, which is
+absent from staging. All 20 pre-existing immediate destination entries retain
+their identities and metadata. No folders, overwrites, merges, deletion or sharing
+changes occurred. The private catalog now references Dropbox; the approved
+metadata-only physics index refresh contains 3,693 records without errors and
+includes the new path. Four requested editions remain unacquired and excluded
+from this filing. Private approval, manifests, index snapshots, verification and
+rollback mapping are in
+`.local/books-2026-11-19-optics/required-seven/filing-results.md` and its manifest.
+
 ## Confirmed user policy — October 19, 2026
 
 - Use this repository to organize files across locations, working through Dropbox.
@@ -96,9 +161,8 @@ updated definitions; all returned no threats detected and unchanged hashes.
 
 ## Pending organization work
 
-- Review the 14 remaining desktop entries. Resolve document and data-export
-  context and keep project assets, aliases, apps, installers and database
-  backups on hold pending dependency and governance checks.
+- Keep the twelve remaining desktop entries on hold. Resolve data-export context
+  and project, alias, app, installer and database-backup dependencies/governance.
 - D004: descendant coverage and unresolved folder meanings/governance.
 - Book catalog: physical location inventory, shelving zones and exceptions,
   canonical Dropbox catalog destination, and edition/label verification.
@@ -253,3 +317,21 @@ magazine and has 3,691 records with no scan errors. The magazine is a local
 placeholder; its cloud bytes were verified separately. No deletions, merges
 or overwrites. Exact paths, identities and undo steps are in
 `.local/B02i-results.md` and its manifest.
+
+## B02j approved and completed — November 21, 2026
+
+The user approved revision 1: two exact Word-document moves and renames into
+existing folders, retaining the study excerpt with its recorded linked-figure
+limitations and archiving the unfilled publication template. Both independently
+retrieved post-move SHA-256 and provider content hashes match the reviewed
+originals. Stable file IDs, sizes and client modification times are preserved;
+provider revisions changed and are recorded. Twelve other immediate desktop
+entries and four existing destination entries are unchanged. No new folders,
+deletions, overwrites, format conversions or physics-index changes occurred.
+Private holdings now reference the verified destinations. Exact paths, approval,
+scan evidence, results and reverse mappings are in `.local/B02j-results.md`
+and its manifest.
+
+## Rubidium article filing completed — December 1, 2026
+
+The user approved revision 1 of the one-file article filing into the existing optics folder. The descriptive rename preserves the reviewed local SHA-256 and size; the original path is absent and all 23 pre-existing entries are unchanged. Dropbox name/path/size are confirmed; cloud bytes were not independently hashed. The private article record, experiment source locator and metadata-only physics filename index are updated. No new folders, overwrites, sharing changes or learner-progress events occurred. Exact approval, verification and reverse mapping are in `.local/papers-2026-12-01-rubidium/filing-results.json` and its manifest.
